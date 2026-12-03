@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ID Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>ID Generator</h1>
+    <p class="subtitle">Create unique identifiers in your browser. Nothing is sent anywhere.</p>
+
+    <label class="label" id="type-label">Type</label>
+    <div class="types" role="group" aria-labelledby="type-label">
+      <button class="type active" data-type="uuid">UUID v4</button>
+      <button class="type" data-type="random">Random</button>
+      <button class="type" data-type="sortable">Sortable</button>
+    </div>
+
+    <label class="label" for="name">Name or prefix (optional)</label>
+    <input id="name" type="text" placeholder="e.g. Supriya Singh" autocomplete="off">
+
+    <label class="label" for="count">How many</label>
+    <input id="count" type="number" min="1" max="100" value="5" inputmode="numeric">
+    <p class="error" id="error" role="alert"></p>
+
+    <button class="generate" id="generate">Generate</button>
+
+    <section class="results" id="results" hidden>
+      <div class="results-head">
+        <span id="results-count"></span>
+        <button class="copy-all" id="copy-all">Copy all</button>
+      </div>
+      <ul id="list"></ul>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
